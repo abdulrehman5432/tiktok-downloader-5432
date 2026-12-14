@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>TikTok Downloader</title>
+  <meta name="description" content="A simple, mobile-friendly video and audio download workspace for content you own or have permission to use.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TikTok Downloader home"><span class="brand-icon">♪</span><span>TikTok <b>Downloader</b></span></a>
+    <a class="profile-nav" href="#profile">My Profile ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> SIMPLE • FAST • RESPONSIVE</div>
+      <h1>Save the videos<br><span>you’re allowed to use.</span></h1>
+      <p class="intro">Paste a TikTok link to get started. Choose video or audio output for content you own or have permission to download.</p>
+      <section class="panel" aria-label="Downloader">
+        <label for="videoUrl">TikTok video link</label>
+        <div class="url-row">
+          <input id="videoUrl" type="url" placeholder="https://www.tiktok.com/@username/video/..." autocomplete="url">
+          <button id="pasteBtn" class="secondary" type="button">Paste</button>
+        </div>
+        <div class="options">
+          <div class="field">
+            <label for="format">Download format</label>
+            <select id="format"><option value="mp4">Video (MP4)</option><option value="mp3">Audio (MP3)</option></select>
+          </div>
+          <div class="field">
+            <label for="quality">Video quality</label>
+            <select id="quality"><option value="source">Original quality</option><option value="1080">1080p (if available)</option><option value="4k">4K (if available)</option></select>
+          </div>
+        </div>
+        <button id="downloadBtn" class="primary" type="button"><span>↓</span> Prepare download</button>
+        <p id="status" class="status" role="status" aria-live="polite">Only download content you own or have permission to use.</p>
+      </section>
+      <div class="trust-row"><span>✓ No account needed</span><span>✓ Works on phones</span><span>✓ Clear quality options</span></div>
+    </section>
+
+    <section class="social-profile" id="profile">
+      <div class="eyebrow">CONNECT WITH US</div>
+      <h2>My Social Profile</h2>
+      <p>Join our channels and follow our profiles.</p>
+      <div class="social-links">
+        <a class="social-link whatsapp" href="https://whatsapp.com/channel/0029VbDbRedKWEKz1gFd141O" target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">◉</span><span><b>WhatsApp Channel</b><small>Follow ᴇᴀɢʟᴇ channel</small></span><strong>Join ↗</strong>
+        </a>
+        <a class="social-link youtube" href="https://www.youtube.com/@xhunterpanelai" target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">▶</span><span><b>YouTube Channel</b><small>@xhunterpanelai</small></span><strong>Subscribe ↗</strong>
+        </a>
+        <a class="social-link tiktok" href="https://www.tiktok.com/@humaimaoffice" target="_blank" rel="noopener noreferrer">
+          <span class="social-symbol">♪</span><span><b>TikTok Profile</b><small>@humaimaoffice</small></span><strong>Follow ↗</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="info">
+      <article><div class="info-icon">01</div><h2>Paste a link</h2><p>Copy a TikTok URL and paste it into the box above.</p></article>
+      <article><div class="info-icon">02</div><h2>Choose a format</h2><p>Select MP4 video or MP3 audio. Quality depends on the source.</p></article>
+      <article><div class="info-icon">03</div><h2>Prepare your file</h2><p>A download service must be connected before public downloads can work.</p></article>
+    </section>
+    <p class="notice"><b>Important:</b> This starter website does not bypass TikTok restrictions or remove watermarks. Connect an authorized provider or use files you have rights to download. 4K is shown only when the source actually offers it.</p>
+  </main>
+  <footer>© <span id="year"></span> TikTok Downloader · Use responsibly</footer>
+  <script src="app.js"></script>
+</body>
+</html>
